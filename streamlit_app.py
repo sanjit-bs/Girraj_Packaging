@@ -17,7 +17,13 @@ st.image(header_image_url, use_column_width=True)
 st.title("Welcome")
 st.write("Entry points appearing below.")
 
-#################### ----------------TDS, Inv, Trasport, Loading, Unloading----------------------- #########################
+#################### -----------------------------TDS--------------------------######################
+st.markdown("---")
+st.subheader("📄 TDS Payee System")
+st.markdown("[TDS Payee System](https://tds-gp-app.streamlit.app)")
+
+
+#################### ----------------Inv, Trasport, Loading, Unloading----------------------- #########################
 st.markdown("---")
 st.subheader("📄 Freight, Inv & Expenses Verification System")
 st.markdown("[Freight, Inv & Expenses Verification System](https://girraj-packaging-payment-app-6ygwp4mpmog.streamlit.app)")
